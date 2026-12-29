@@ -1,5 +1,7 @@
 # Clinic bookings dashboard: a role-based Next.js + Supabase app
 
+[![tests](https://github.com/enxo7899/clinic-dashboard/actions/workflows/pages.yml/badge.svg)](https://github.com/enxo7899/clinic-dashboard/actions/workflows/pages.yml) [![live demo](https://img.shields.io/badge/live_demo-open-1d6a82)](https://enxo7899.github.io/clinic-dashboard/) [![licence: MIT](https://img.shields.io/badge/licence-MIT-555)](LICENSE)
+
 A clinic that runs bookings on paper and WhatsApp needs one calendar, staff logins, and rules that stop mistakes. This is a working MVP for a fictional dental clinic: receptionists book, dentists see only their own day, the admin sees reports, and the permission rules are enforced in code and in the database.
 
 **▶ Live demo: https://enxo7899.github.io/clinic-dashboard/** (click "Sign in as Receptionist", then "Try to break a rule")
